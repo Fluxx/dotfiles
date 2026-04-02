@@ -1,0 +1,56 @@
+{
+  "awsAuthRefresh": "aws sso login --profile ai",
+  "env": {
+    "ANTHROPIC_MODEL": "arn:aws:bedrock:us-west-2:753965154049:inference-profile/global.anthropic.claude-sonnet-4-5-20250929-v1:0",
+    "ANTHROPIC_SMALL_FAST_MODEL": "arn:aws:bedrock:us-west-2:753965154049:inference-profile/us.anthropic.claude-3-5-haiku-20241022-v1:0",
+    "AWS_REGION": "us-west-2",
+    "CLAUDE_CODE_USE_BEDROCK": "1",
+    "AWS_PROFILE": "claude-code"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(mcp list-tools:*)",
+      "mcp__strava-code-search__hal_search_code",
+      "Bash(go:*)",
+      "Bash(make:*)",
+      "Bash(ls:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(git checkout:*)",
+      "Bash(git fetch:*)",
+      "Bash(git add:*)",
+      "Bash(git show:*)",
+      "Bash(git stash:*)",
+      "Bash(git pull:*)",
+      "Bash(grep:*)",
+      "Bash(golangci-lint run:*)",
+      "Bash(fieldalignment -fix:*)",
+      "Bash(gofmt:*)",
+      "Bash(mkdir:*)"
+    ],
+    "ask": [
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(gh pr comment:*)",
+      "Bash(gh issue comment:*)"
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh",
+    "padding": 2
+  },
+  "terminalProgressBarEnabled": true,
+  "enabledPlugins": {
+    "gopls-lsp@claude-plugins-official": true
+  },
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "working"
+    ]
+  }
+}
