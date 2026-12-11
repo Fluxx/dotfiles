@@ -21,3 +21,6 @@ target/
 
 **/.claude/settings.local.json
 .claude
+project/.boot/
+project/.ivy/
+project/.sbtboot/
