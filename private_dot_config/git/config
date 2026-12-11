@@ -1,0 +1,34 @@
+[github]
+  user = Fluxx
+[alias]
+  co              = checkout
+  ll              = log --graph --decorate --pretty=oneline --abbrev-commit --max-count=30
+  bv              = !git branch --color -v | cut -c1-100
+  fixup           = commit --amend -C HEAD
+  rup             = !git fetch && git rebase origin/main
+  st              = status --branch --short
+  cam             = commit -am
+  conflicted      = !git ls-files -u | cut -f 2 | sort -u
+  web             = !bash -c 'hub browse -- blob/$(git rev-parse HEAD)/$0'
+  web-blame       = !bash -c 'hub browse -- blame/$(git rev-parse HEAD)/$0'
+  feature         = checkout -b
+  stat            = diff --stat
+  wups            = reset --hard HEAD^
+  done            = !git checkout main && git branch -D @{-1} && git pull
+  repush          = !git pull && git push
+[color]
+  ui = auto
+[user]
+	name = Jeff Pollard
+	email = jeff.pollard@gmail.com
+[push]
+  default = current
+  autoSetupRemote = true
+[core]
+  excludesfile = ~/.config/git/ignore
+[pull]
+  rebase = true
+[merge]
+  conflictstyle = diff3
+[fetch]
+  prune = true

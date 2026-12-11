@@ -1,0 +1,16 @@
+.DS_Store
+.svn
+*~
+*.swp
+*.rbc
+*.sublime-workspace
+*.pyc
+.private
+*.rdb
+.jvmopts
+.sbtopts
+.ruby-version
+.bloop
+.metals
+.vscode
+metals.sbt
