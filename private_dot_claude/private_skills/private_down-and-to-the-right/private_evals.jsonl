@@ -1,0 +1,9 @@
+{"prompt": "assess performance of batter", "should_trigger": true}
+{"prompt": "get stride down and to the right", "should_trigger": true}
+{"prompt": "find latency improvement candidates for the WorkoutsScreen operation", "should_trigger": true}
+{"prompt": "do a perf audit of the activities service's Thrift endpoints", "should_trigger": true}
+{"prompt": "which GraphQL operations in batter-graphql spend the most total time and how do we cut it?", "should_trigger": true}
+{"prompt": "investigate this PagerDuty alert for feed", "should_trigger": false}
+{"prompt": "right-size CPU and memory for graphql-router", "should_trigger": false}
+{"prompt": "write a PromQL query for the 5xx rate on stride", "should_trigger": false}
+{"prompt": "review my PR", "should_trigger": false}
