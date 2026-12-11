@@ -13,14 +13,4 @@
 .bloop
 .metals
 .vscode
-.scalafix.conf
 metals.sbt
-.bsp/
-.sbtopt
-target/
-
-**/.claude/settings.local.json
-.claude
-project/.boot/
-project/.ivy/
-project/.sbtboot/
