@@ -3,3 +3,4 @@ if status is-interactive
 end
 
 fish_add_path /opt/homebrew/bin
+set -gx GOPRIVATE "github.com/strava/*"

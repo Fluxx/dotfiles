@@ -32,3 +32,5 @@
   conflictstyle = diff3
 [fetch]
   prune = true
+[url "git@github.com:"]
+	insteadOf = https://github.com/
