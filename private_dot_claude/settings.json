@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {
+    "CLAUDE_CODE_USE_BEDROCK": "1",
+    "AWS_REGION": "us-east-1",
+    "AWS_PROFILE": "claude-code",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "us.anthropic.claude-sonnet-4-5-20250929-v1:0",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "us.anthropic.claude-opus-5-5",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "permissions": {
+    "allow": [
+      "Edit(//tmp/scratch.txt)",
+      "MultiEdit(*)",
+      "Bash(./strv generate:*)",
+      "Bash(echo:*)",
+      "Bash(find:*)",
+      "Bash(gh api:*)",
+      "Bash(gh pr:*)",
+      "Bash(gh run:*)",
+      "Bash(gh workflow:*)",
+      "Bash(git add:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)",
+      "mcp__ios-simulator__ui_view",
+      "mcp__ios-simulator__screenshot",
+      "mcp__ios-simulator__ui_tap",
+      "mcp__ios-simulator__get_booted_sim_id",
+      "mcp__ios-simulator__ui_type",
+      "mcp__ios-simulator__ui_describe_all",
+      "mcp__ios-simulator__ui_describe_point",
+      "Bash(git checkout:*)",
+      "Bash(git clone:*)",
+      "Bash(git commit:*)",
+      "Bash(git fetch:*)",
+      "Bash(git init:*)",
+      "Bash(git log:*)",
+      "Bash(git merge:*)",
+      "Bash(git pull:*)",
+      "Bash(git rebase:*)",
+      "Bash(git restore:*)",
+      "Bash(git stash:*)",
+      "Bash(git worktree:*)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "Bash(python3:*)",
+      "Bash(sed:*)",
+      "Bash(swift:*)",
+      "Bash(swiftc:*)",
+      "Bash(swiftlint:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(xcrun:*)",
+      "WebFetch(domain:*)"
+    ],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "auto",
+    "additionalDirectories": []
+  },
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "osascript -e \"display notification '$MESSAGE' with title '$TITLE' sound name 'Glass'\""
+          }
+        ]
+      }
+    ]
+  },
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": [
+      "Thinking"
+    ]
+  },
+  "theme": "auto",
+  "awsAuthRefresh": "aws sso login --sso-session strava"
+}
