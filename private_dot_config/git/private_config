@@ -21,6 +21,7 @@
 [user]
 	name = Jeff Pollard
 	email = jeff.pollard@gmail.com
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAFkUnpY8Z+IF2h0GPedT479G/4T6krNK4V2NNRQLrtu
 [push]
   default = current
   autoSetupRemote = true
@@ -34,3 +35,9 @@
   prune = true
 [url "git@github.com:"]
 	insteadOf = https://github.com/
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[commit]
+	gpgsign = true

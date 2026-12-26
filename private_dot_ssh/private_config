@@ -1,0 +1,19 @@
+Host *
+ AddKeysToAgent yes
+ UseKeychain yes
+ IdentityFile ~/.ssh/id_rsa
+
+Host github.com
+  AddKeysToAgent yes
+  StrictHostKeyChecking no
+  IdentityFile ~/.ssh/id_rsa
+  User git
+
+Host dmz
+  Hostname dmz.prod.strava.com
+  User jpollard
+  ControlMaster auto
+  ControlPath ~/.ssh/dmz-%r%h:%p
+
+Host *
+  IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
